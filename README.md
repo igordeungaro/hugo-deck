@@ -158,3 +158,12 @@ We also bundle some libraries in binary/WASM form:
 - [libwebp](https://github.com/webmproject/libwebp), [BSD-3-Clause license](https://github.com/webmproject/libwebp?tab=BSD-3-Clause-1-ov-file#readme)
 - [Katex](https://github.com/KaTeX/KaTeX), [MIT license](https://github.com/KaTeX/KaTeX?tab=MIT-1-ov-file#readme)
 - [QuickJS](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme), [License](https://github.com/bellard/quickjs?tab=License-1-ov-file#readme)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [gohugoio/hugo](https://github.com/gohugoio/hugo), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/gohugoio/hugo
